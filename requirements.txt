@@ -1,0 +1,27 @@
+# ============================================================
+# requirements.txt — QA Web Automation Suite
+# ============================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Python version: 3.9+
+# ============================================================
+
+# --- Core test framework ---
+# pytest is the industry-standard Python testing framework.
+# It provides test discovery, fixtures, parametrize, and rich reporting.
+pytest==8.3.5
+
+# pytest-html generates a self-contained HTML test report.
+# Run with: pytest --html=report.html --self-contained-html
+pytest-html==4.1.1
+
+# --- Browser automation ---
+# selenium communicates with browsers via the WebDriver protocol.
+# Selenium 4.x includes Selenium Manager which auto-downloads ChromeDriver.
+selenium==4.27.1
+
+# --- Utility ---
+# webdriver-manager is an alternative helper to manage browser drivers
+# (optional when using Selenium 4's built-in Selenium Manager).
+webdriver-manager==4.0.2
